@@ -1,4 +1,5 @@
 # TaskMinder - Task Management
+<img width="1863" height="878" alt="image" src="https://github.com/user-attachments/assets/d3983002-aa0b-4f26-9a87-870ac0712809" />
 
 ## Features
 
